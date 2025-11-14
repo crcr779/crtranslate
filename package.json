@@ -1,0 +1,9 @@
+{
+  "name": "voice-translate-netlify-openai",
+  "version": "1.0.0",
+  "description": "Voice translate site (English/Japanese -> Chinese) for Netlify using OpenAI",
+  "main": "netlify/functions/translate.js",
+  "scripts": { "start": "netlify dev" },
+  "dependencies": { "openai": "^4.8.0" },
+  "engines": { "node": "18.x" }
+}
